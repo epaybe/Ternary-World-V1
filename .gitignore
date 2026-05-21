@@ -1,0 +1,26 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyTorch checkpoints and weight storage
+checkpoints/
+*.pt
+*.pth
+*.bin
+
+# Log directories and experiment trackers
+logs/
+wandb/
+.web_assets/
+
+# Jupyter Notebook checkpoints and caches
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# OS specific files
+.DS_Store
+.DS_Store?
+ehthumbs.db
+Icon?
+Thumbs.db
